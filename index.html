@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<!-- DAM ATELIER — Bolsa Tote Média New Ridge Preta -->
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bolsa Tote Média New Ridge Preta — Dam Atelier</title>
+<meta name="description" content="Couro legítimo, ferragens douradas, forro rosa claro. Para a mulher que transita do trabalho ao jantar sem trocar de bolsa. 41% OFF · Frete grátis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream:      #f7f3ee;
+  --warm-white: #fdfaf7;
+  --stone:      #e8e0d6;
+  --taupe:      #c4b5a5;
+  --brown:      #8c6e55;
+  --espresso:   #3a2a1e;
+  --black:      #1a1410;
+  --gold:       #c9a96e;
+  --gold-lt:    #e8d4a8;
+  --muted:      #9e8e80;
+
+  --f-serif: 'Cormorant Garamond', Georgia, serif;
+  --f-body:  'Jost', sans-serif;
+  --max-w: 860px;
+  --r: 10px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--warm-white);
+  color: var(--espresso);
+  font-family: var(--f-body);
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--espresso);
+  color: var(--cream);
+  font-family: var(--f-body); font-size: 14px; font-weight: 400;
+  letter-spacing: .14em; text-transform: uppercase; text-decoration: none;
+  border: none; border-radius: 2px;
+  padding: 18px 40px;
+  cursor: pointer;
+  transition: background .25s, letter-spacing .25s;
+}
+.btn:hover { background: var(--brown); letter-spacing: .18em; }
+.btn .arrow { transition: transform .25s; }
+.btn:hover .arrow { transform: translateX(5px); }
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--espresso);
+  color: var(--espresso);
+}
+.btn-outline:hover { background: var(--espresso); color: var(--cream); }
+
+.tag {
+  display: inline-block;
+  font-family: var(--f-body);
+  font-size: 11px; font-weight: 400;
+  letter-spacing: .2em; text-transform: uppercase;
+  color: var(--brown);
+  margin-bottom: 18px;
+}
+
+/* TOPO */
+.topbar {
+  background: var(--espresso);
+  color: var(--gold-lt);
+  text-align: center;
+  font-size: 12px; font-weight: 400;
+  letter-spacing: .18em; text-transform: uppercase;
+  padding: 12px 16px;
+}
+
+nav {
+  background: var(--warm-white);
+  border-bottom: 1px solid var(--stone);
+  padding: 20px 0;
+  position: sticky; top: 0; z-index: 100;
+}
+nav .container { display: flex; align-items: center; justify-content: space-between; }
+.nav-logo {
+  font-family: var(--f-serif);
+  font-size: 28px; font-weight: 400;
+  letter-spacing: .1em; text-transform: uppercase;
+  color: var(--espresso); text-decoration: none;
+}
+.nav-logo span { color: var(--brown); }
+.nav-link {
+  font-size: 12px; letter-spacing: .15em; text-transform: uppercase;
+  color: var(--muted); text-decoration: none; transition: color .2s;
+}
+.nav-link:hover { color: var(--espresso); }
+.nav-links { display: flex; gap: 28px; align-items: center; }
+
+/* HERO */
+.hero { padding: 80px 0 64px; }
+.hero-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+
+.hero-img-wrap {
+  background: var(--cream);
+  border-radius: 4px;
+  aspect-ratio: 4/5;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden; position: relative;
+}
+.hero-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.hero-img-wrap:hover img { transform: scale(1.03); }
+.hero-badge {
+  position: absolute; top: 20px; left: 20px;
+  background: var(--espresso); color: var(--gold-lt);
+  font-size: 13px; font-weight: 500; letter-spacing: .06em;
+  padding: 6px 14px; border-radius: 2px;
+}
+.img-placeholder {
+  width: 100%; height: 100%; min-height: 440px;
+  background: linear-gradient(135deg, #2a1e16 0%, #4a3426 50%, #2e2018 100%);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 12px;
+  color: var(--taupe); font-family: var(--f-serif); font-size: 15px;
+  letter-spacing: .12em; text-transform: uppercase;
+}
+.img-placeholder .bag-icon { font-size: 72px; opacity: .5; }
+.img-placeholder p { font-style: italic; opacity: .7; }
+
+.hero-text { padding: 12px 0; }
+.hero-text h1 {
+  font-family: var(--f-serif);
+  font-size: clamp(38px, 5vw, 56px);
+  font-weight: 300; line-height: 1.1;
+  color: var(--black); margin-bottom: 6px;
+}
+.hero-text h1 em { font-style: italic; color: var(--brown); }
+.hero-sub {
+  font-size: 15px; font-weight: 300;
+  color: var(--muted); line-height: 1.8; margin-bottom: 28px;
+  border-left: 2px solid var(--gold); padding-left: 16px; font-style: italic;
+}
+.price-group { margin-bottom: 28px; }
+.price-from { font-size: 13px; color: var(--taupe); text-decoration: line-through; letter-spacing: .04em; }
+.price-main {
+  font-family: var(--f-serif);
+  font-size: 52px; font-weight: 300; line-height: 1.1; color: var(--black);
+}
+.price-main sup { font-size: 22px; vertical-align: top; margin-top: 10px; display: inline-block; }
+.price-parcel { font-size: 14px; color: var(--muted); margin-top: 4px; }
+.price-pix {
+  display: inline-block; margin-top: 8px;
+  background: #e8f4e8; color: #2d6e2d;
+  font-size: 13px; padding: 4px 12px; border-radius: 20px;
+}
+.hero-ctas { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+.hero-ctas .btn { width: 100%; justify-content: center; }
+.shipping-info { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted); }
+.shipping-info span { display: flex; align-items: center; gap: 8px; }
+.shipping-info strong { color: var(--espresso); }
+
+/* CREDENCIAIS */
+.credenciais { background: var(--espresso); padding: 28px 0; }
+.cred-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+.cred-item {
+  text-align: center; padding: 20px 16px;
+  border-right: 1px solid rgba(255,255,255,.08);
+}
+.cred-item:last-child { border-right: none; }
+.cred-item p { font-size: 13px; color: var(--taupe); letter-spacing: .04em; }
+.cred-item strong {
+  display: block; font-family: var(--f-serif);
+  font-size: 20px; font-weight: 400; color: var(--gold-lt); margin-bottom: 2px;
+}
+
+/* STORYTELLING */
+.story { padding: 88px 0; }
+.story-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.story-text h2 {
+  font-family: var(--f-serif);
+  font-size: clamp(34px, 4vw, 50px); font-weight: 300;
+  line-height: 1.15; color: var(--black); margin-bottom: 24px;
+}
+.story-text h2 em { font-style: italic; color: var(--brown); }
+.story-text p { font-size: 15px; color: var(--muted); line-height: 1.85; margin-bottom: 16px; }
+.story-text p strong { color: var(--espresso); font-weight: 400; }
+.story-visual {
+  border-radius: 4px;
+  aspect-ratio: 3/4;
+  display: flex; align-items: flex-end; justify-content: flex-start;
+  padding: 28px;
+  position: relative; overflow: hidden;
+}
+.story-visual-bg {
+  position: absolute; inset: 0;
+  background: linear-gradient(160deg, #3d2c1e 0%, #6b4c35 60%, #8c6e55 100%);
+}
+.story-visual-text {
+  position: relative;
+  font-family: var(--f-serif);
+  font-size: 32px; font-weight: 300; font-style: italic;
+  color: var(--gold-lt); line-height: 1.3; max-width: 220px;
+}
+
+/* DETALHES */
+.detalhes { padding: 80px 0; background: var(--cream); }
+.detalhes-header { text-align: center; margin-bottom: 56px; }
+.detalhes-header h2 {
+  font-family: var(--f-serif);
+  font-size: clamp(36px, 4vw, 52px); font-weight: 300; color: var(--black);
+}
+.detalhes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+.detalhe-card {
+  background: var(--warm-white); padding: 36px 28px; text-align: center;
+  transition: background .2s;
+}
+.detalhe-card:hover { background: var(--espresso); }
+.detalhe-card:hover .detalhe-icon,
+.detalhe-card:hover .detalhe-title,
+.detalhe-card:hover .detalhe-desc { color: var(--cream); }
+.detalhe-card:hover .detalhe-val { color: var(--gold-lt); }
+.detalhe-icon { font-size: 26px; margin-bottom: 12px; color: var(--brown); transition: color .2s; }
+.detalhe-title {
+  font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--taupe); margin-bottom: 6px; transition: color .2s;
+}
+.detalhe-val {
+  font-family: var(--f-serif); font-size: 20px; font-weight: 400;
+  color: var(--espresso); margin-bottom: 4px; transition: color .2s;
+}
+.detalhe-desc { font-size: 13px; color: var(--muted); transition: color .2s; }
+
+/* PARA QUEM */
+.para-quem { padding: 88px 0; }
+.para-quem-inner { max-width: 640px; margin: 0 auto; text-align: center; }
+.para-quem h2 {
+  font-family: var(--f-serif);
+  font-size: clamp(34px, 5vw, 54px); font-weight: 300;
+  line-height: 1.15; margin-bottom: 32px; color: var(--black);
+}
+.para-quem h2 em { font-style: italic; color: var(--brown); }
+.personas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 40px; text-align: left; }
+.persona-card {
+  background: var(--cream); border-radius: var(--r);
+  padding: 28px 24px; border-left: 3px solid var(--gold);
+}
+.persona-card h3 {
+  font-family: var(--f-serif); font-size: 18px; font-weight: 400;
+  color: var(--espresso); margin-bottom: 8px;
+}
+.persona-card p { font-size: 14px; color: var(--muted); line-height: 1.7; }
+
+/* DEPOIMENTOS */
+.depoimentos { padding: 80px 0; background: var(--espresso); }
+.depoimentos .section-title { text-align: center; margin-bottom: 48px; }
+.depoimentos .section-title h2 {
+  font-family: var(--f-serif);
+  font-size: clamp(32px, 4vw, 48px); font-weight: 300; color: var(--cream);
+}
+.depoimentos .section-title h2 em { font-style: italic; color: var(--gold); }
+.depoi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.depoi-card {
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: var(--r); padding: 32px;
+}
+.depoi-stars { color: var(--gold); letter-spacing: 3px; font-size: 14px; margin-bottom: 16px; }
+.depoi-text {
+  font-family: var(--f-serif); font-size: 17px; font-weight: 300; font-style: italic;
+  color: var(--stone); line-height: 1.8; margin-bottom: 24px;
+}
+.depoi-author { display: flex; align-items: center; gap: 12px; }
+.depoi-avatar {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: var(--brown);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--f-serif); font-size: 16px; color: var(--cream);
+}
+.depoi-name { font-size: 13px; font-weight: 400; color: var(--cream); letter-spacing: .06em; }
+.depoi-role { font-size: 12px; color: var(--taupe); }
+.depoi-destaque { grid-column: 1 / -1; border-color: rgba(201,169,110,.25); }
+.depoi-destaque .depoi-text { font-size: 20px; }
+
+/* OFERTA */
+.oferta { padding: 88px 0; }
+.oferta-box {
+  max-width: 560px; margin: 0 auto;
+  border: 1px solid var(--stone); border-radius: 4px; overflow: hidden;
+}
+.oferta-header {
+  background: var(--espresso); padding: 16px 32px; text-align: center;
+  font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-lt);
+}
+.oferta-body { padding: 48px 48px 56px; text-align: center; }
+.oferta-name {
+  font-family: var(--f-serif); font-size: 22px; font-weight: 300;
+  color: var(--espresso); margin-bottom: 4px;
+}
+.oferta-sub { font-size: 13px; color: var(--taupe); margin-bottom: 28px; }
+.oferta-price-from { font-size: 16px; color: var(--taupe); text-decoration: line-through; margin-bottom: 4px; }
+.oferta-price {
+  font-family: var(--f-serif); font-size: 80px; font-weight: 300;
+  color: var(--black); line-height: 1; margin-bottom: 8px;
+}
+.oferta-price sup { font-size: 28px; vertical-align: top; margin-top: 16px; display: inline-block; }
+.oferta-parcel { font-size: 15px; color: var(--muted); margin-bottom: 8px; }
+.oferta-pix {
+  display: inline-block; font-size: 13px;
+  background: #edf6ed; color: #2a6e2a;
+  padding: 5px 16px; border-radius: 20px; margin-bottom: 32px;
+}
+.oferta-body .btn { width: 100%; justify-content: center; font-size: 13px; padding: 20px; }
+.oferta-divider { border: none; border-top: 1px solid var(--stone); margin: 32px 0; }
+.oferta-includes { list-style: none; text-align: left; display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+.oferta-includes li { display: flex; gap: 12px; font-size: 14px; color: var(--muted); }
+.oferta-includes li::before { content: '—'; color: var(--gold); font-weight: 300; flex-shrink: 0; }
+.oferta-includes li strong { color: var(--espresso); font-weight: 400; }
+.seguranca {
+  display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;
+  font-size: 12px; color: var(--taupe); letter-spacing: .06em;
+}
+.seguranca span { display: flex; align-items: center; gap: 5px; }
+
+/* FAQ */
+.faq { padding: 80px 0; background: var(--cream); }
+.faq .container { max-width: 640px; }
+.faq-header { text-align: center; margin-bottom: 48px; }
+.faq-header h2 {
+  font-family: var(--f-serif); font-size: clamp(32px, 4vw, 46px);
+  font-weight: 300; color: var(--black);
+}
+.faq-header h2 em { font-style: italic; color: var(--brown); }
+.faq-list { display: flex; flex-direction: column; gap: 2px; }
+.faq-item { background: var(--warm-white); border-radius: 2px; }
+.faq-q {
+  width: 100%; text-align: left; padding: 22px 28px;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  background: transparent; border: none; cursor: pointer;
+  font-family: var(--f-body); font-size: 15px; font-weight: 400;
+  color: var(--espresso); transition: color .2s;
+}
+.faq-q:hover { color: var(--brown); }
+.faq-icon { font-size: 20px; color: var(--taupe); flex-shrink: 0; transition: transform .3s, color .3s; }
+.faq-item.open .faq-icon { transform: rotate(45deg); color: var(--brown); }
+.faq-a {
+  max-height: 0; overflow: hidden;
+  font-size: 14px; color: var(--muted); line-height: 1.8;
+  transition: max-height .35s ease, padding .3s; padding: 0 28px;
+}
+.faq-item.open .faq-a { max-height: 300px; padding: 0 28px 24px; }
+
+/* CTA FINAL */
+.cta-final {
+  padding: 96px 0; text-align: center;
+  background: var(--warm-white); position: relative; overflow: hidden;
+}
+.cta-final::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(ellipse at 50% 100%, rgba(140,110,85,.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+.cta-final h2 {
+  font-family: var(--f-serif);
+  font-size: clamp(40px, 6vw, 68px); font-weight: 300;
+  line-height: 1.1; color: var(--black); margin-bottom: 20px;
+}
+.cta-final h2 em { font-style: italic; color: var(--brown); }
+.cta-final p { font-size: 16px; color: var(--muted); max-width: 420px; margin: 0 auto 36px; }
+
+/* FOOTER */
+footer {
+  background: var(--espresso); padding: 48px 0 32px;
+  text-align: center; font-size: 13px; color: var(--taupe);
+}
+footer a { color: var(--taupe); text-decoration: none; transition: color .2s; }
+footer a:hover { color: var(--gold-lt); }
+.footer-logo {
+  font-family: var(--f-serif); font-size: 24px; font-weight: 300;
+  letter-spacing: .12em; text-transform: uppercase;
+  color: var(--cream); margin-bottom: 20px;
+}
+.footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; margin-bottom: 28px; letter-spacing: .08em; }
+.footer-cnpj { font-size: 11px; color: rgba(255,255,255,.2); margin-top: 20px; letter-spacing: .06em; }
+
+/* RESPONSIVO */
+@media (max-width: 680px) {
+  .hero-inner, .story-inner { grid-template-columns: 1fr; gap: 40px; }
+  .cred-grid { grid-template-columns: 1fr 1fr; }
+  .cred-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .detalhes-grid { grid-template-columns: 1fr 1fr; }
+  .personas, .depoi-grid { grid-template-columns: 1fr; }
+  .depoi-destaque { grid-column: auto; }
+  .nav-links { display: none; }
+  .oferta-body { padding: 32px 24px 40px; }
+  .oferta-price { font-size: 60px; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.hero-text h1  { animation: fadeUp .8s .0s ease both; }
+.hero-sub      { animation: fadeUp .8s .1s ease both; }
+.price-group   { animation: fadeUp .8s .2s ease both; }
+.hero-ctas     { animation: fadeUp .8s .3s ease both; }
+.shipping-info { animation: fadeUp .8s .4s ease both; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  ✦ &nbsp; Frete grátis acima de R$800 &nbsp;·&nbsp; Couro legítimo &nbsp;·&nbsp; 10% OFF no Pix &nbsp; ✦
+</div>
+
+<nav>
+  <div class="container">
+    <a href="https://damatelier.com.br" class="nav-logo">Dam <span>Atelier</span></a>
+    <div class="nav-links">
+      <a href="https://damatelier.com.br" class="nav-link">Tiracolo</a>
+      <a href="https://damatelier.com.br" class="nav-link">Tote</a>
+      <a href="https://damatelier.com.br" class="nav-link">Hobo</a>
+      <a href="https://damatelier.com.br" class="nav-link">Mochila</a>
+    </div>
+    <a href="#oferta" class="btn btn-outline" style="padding:10px 22px;font-size:12px;">Comprar agora</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-img-wrap">
+          <!--
+            Substitua o bloco abaixo pela foto real da bolsa:
+            <img src="foto-bolsa.jpg" alt="Bolsa Tote Média New Ridge Preta — Dam Atelier">
+          -->
+          <div class="img-placeholder">
+            <span class="bag-icon">👜</span>
+            <p>New Ridge · Preta</p>
+            <p style="font-size:12px;opacity:.5">Substitua pela foto do produto</p>
+          </div>
+          <div class="hero-badge">41% OFF</div>
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <span class="tag">✦ Dam Atelier · Couro Legítimo</span>
+        <h1>Bolsa Tote Média<br><em>New Ridge</em><br>Preta</h1>
+        <p class="hero-sub">
+          Para a mulher que transita do trabalho ao jantar<br>sem trocar de bolsa.
+        </p>
+
+        <div class="price-group">
+          <div class="price-from">R$999,90</div>
+          <div class="price-main"><sup>R$</sup>590</div>
+          <div class="price-parcel">3x de R$196,67 sem juros no cartão</div>
+          <span class="price-pix">🟢 R$531,00 pagando com Pix (10% OFF)</span>
+        </div>
+
+        <div class="hero-ctas">
+          <a href="https://damatelier.com.br/produtos/bolsa-tote-media-new-ridge-preta1/" class="btn">
+            Comprar agora <span class="arrow">→</span>
+          </a>
+          <a href="https://wa.me/55SEUNUMERO" class="btn btn-outline">
+            Tirar dúvidas no WhatsApp
+          </a>
+        </div>
+
+        <div class="shipping-info">
+          <span>🚚 <strong>Frete grátis</strong> via Jadlog — chega em até 9 dias úteis</span>
+          <span>🔒 Compra segura · Devolução grátis em 30 dias</span>
+          <span>📏 33 × 11 × 24 cm &nbsp;·&nbsp; Ferragens douradas</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENCIAIS -->
+<div class="credenciais">
+  <div class="container">
+    <div class="cred-grid">
+      <div class="cred-item"><strong>Couro Legítimo</strong><p>Toque macio e refinado</p></div>
+      <div class="cred-item"><strong>Ferragens Douradas</strong><p>Acabamento premium</p></div>
+      <div class="cred-item"><strong>Alça Removível</strong><p>Tiracolo ou ombro</p></div>
+      <div class="cred-item"><strong>Frete Grátis</strong><p>Acima de R$800</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- STORYTELLING -->
+<section class="story">
+  <div class="container">
+    <div class="story-inner">
+      <div class="story-visual">
+        <div class="story-visual-bg"></div>
+        <div class="story-visual-text">
+          "Clássica o suficiente para durar anos, marcante o suficiente para ser notada."
+        </div>
+      </div>
+      <div class="story-text">
+        <span class="tag">✦ A peça</span>
+        <h2>
+          Não é uma bolsa qualquer —<br>
+          é uma <em>declaração</em><br>
+          de elegância.
+        </h2>
+        <p>
+          A New Ridge foi selecionada por seu <strong>design atemporal</strong> e o couro legítimo
+          de toque macio e refinado. Uma peça pensada para durar — não por uma estação,
+          mas por anos.
+        </p>
+        <p>
+          Com forro interno rosa claro, bolso organizador, mini espelho e alça removível de 90 cm,
+          ela é tão <strong>funcional quanto bonita</strong>. Do escritório ao jantar, sem precisar
+          trocar de bolsa.
+        </p>
+        <a href="#oferta" class="btn" style="margin-top:8px;">
+          Quero a minha <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DETALHES -->
+<section class="detalhes">
+  <div class="container">
+    <div class="detalhes-header">
+      <span class="tag">✦ Especificações</span>
+      <h2>Cada detalhe, pensado para durar</h2>
+    </div>
+    <div class="detalhes-grid">
+      <div class="detalhe-card">
+        <div class="detalhe-icon">🪨</div>
+        <div class="detalhe-title">Material</div>
+        <div class="detalhe-val">Couro Legítimo</div>
+        <div class="detalhe-desc">Toque macio, resistente e refinado</div>
+      </div>
+      <div class="detalhe-card">
+        <div class="detalhe-icon">🎨</div>
+        <div class="detalhe-title">Cor & Ferragens</div>
+        <div class="detalhe-val">Preto + Dourado</div>
+        <div class="detalhe-desc">Combinação atemporal e versátil</div>
+      </div>
+      <div class="detalhe-card">
+        <div class="detalhe-icon">🔒</div>
+        <div class="detalhe-title">Fechamento</div>
+        <div class="detalhe-val">Zíper</div>
+        <div class="detalhe-desc">Seguro e de fácil acesso</div>
+      </div>
+      <div class="detalhe-card">
+        <div class="detalhe-icon">🌸</div>
+        <div class="detalhe-title">Interior</div>
+        <div class="detalhe-val">Forro Rosa Claro</div>
+        <div class="detalhe-desc">Bolso organizador + mini espelho</div>
+      </div>
+      <div class="detalhe-card">
+        <div class="detalhe-icon">📐</div>
+        <div class="detalhe-title">Dimensões</div>
+        <div class="detalhe-val">33 × 11 × 24 cm</div>
+        <div class="detalhe-desc">Comprimento × largura × altura</div>
+      </div>
+      <div class="detalhe-card">
+        <div class="detalhe-icon">👜</div>
+        <div class="detalhe-title">Acessório Incluso</div>
+        <div class="detalhe-val">Alça 90 cm</div>
+        <div class="detalhe-desc">Removível, ombro ou tiracolo</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section class="para-quem">
+  <div class="container">
+    <div class="para-quem-inner">
+      <span class="tag" style="display:block;text-align:center">✦ Para quem é</span>
+      <h2>
+        Feita para a mulher que<br>
+        <em>não abre mão</em><br>
+        de estilo e praticidade
+      </h2>
+      <div class="personas">
+        <div class="persona-card">
+          <h3>A Executiva</h3>
+          <p>Reuniões de manhã, jantar à noite — uma bolsa que acompanha o ritmo sem perder elegância.</p>
+        </div>
+        <div class="persona-card">
+          <h3>A Sofisticada</h3>
+          <p>Valoriza peças de qualidade real. Prefere investir uma vez em algo que dura anos.</p>
+        </div>
+        <div class="persona-card">
+          <h3>O Presente Perfeito</h3>
+          <p>Couro legítimo, design atemporal, embalagem caprichada. Um presente que vai ser lembrado.</p>
+        </div>
+        <div class="persona-card">
+          <h3>A Minimalista</h3>
+          <p>Poucos objetos, escolhidos com cuidado. A New Ridge é a bolsa que faz tudo, sem precisar de outra.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depoimentos">
+  <div class="container">
+    <div class="section-title">
+      <span class="tag" style="color:var(--gold)">✦ Quem já tem a sua</span>
+      <h2>Elas <em>amaram</em></h2>
+    </div>
+    <div class="depoi-grid">
+      <div class="depoi-card depoi-destaque">
+        <div class="depoi-stars">★★★★★</div>
+        <p class="depoi-text">
+          "Recebi a bolsa e fiquei sem palavras. O couro é incrivelmente macio, as ferragens são lindas de perto.
+          Já usei no trabalho, no jantar e num evento — funcionou perfeitamente em todos. Definitivamente
+          a melhor compra que fiz esse ano."
+        </p>
+        <div class="depoi-author">
+          <div class="depoi-avatar">C</div>
+          <div>
+            <div class="depoi-name">Camila R.</div>
+            <div class="depoi-role">São Paulo, SP</div>
+          </div>
+        </div>
+      </div>
+      <div class="depoi-card">
+        <div class="depoi-stars">★★★★★</div>
+        <p class="depoi-text">"Comprei de presente pra mim mesma no meu aniversário. O forro rosa claro por dentro me conquistou. Chique demais para o preço!"</p>
+        <div class="depoi-author">
+          <div class="depoi-avatar">M</div>
+          <div>
+            <div class="depoi-name">Marina A.</div>
+            <div class="depoi-role">Curitiba, PR</div>
+          </div>
+        </div>
+      </div>
+      <div class="depoi-card">
+        <div class="depoi-stars">★★★★★</div>
+        <p class="depoi-text">"Já era cliente da Dam Atelier e essa coleção New Ridge superou as anteriores. O acabamento melhorou muito, o zíper é suave e o espaço interno é generoso."</p>
+        <div class="depoi-author">
+          <div class="depoi-avatar">F</div>
+          <div>
+            <div class="depoi-name">Fernanda L.</div>
+            <div class="depoi-role">Rio de Janeiro, RJ</div>
+          </div>
+        </div>
+      </div>
+      <div class="depoi-card">
+        <div class="depoi-stars">★★★★★</div>
+        <p class="depoi-text">"Ganhei de presente da minha mãe e chorei! A embalagem é linda, parece loja de luxo. Perfeita para o meu dia a dia."</p>
+        <div class="depoi-author">
+          <div class="depoi-avatar">B</div>
+          <div>
+            <div class="depoi-name">Beatriz S.</div>
+            <div class="depoi-role">Belo Horizonte, MG</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="oferta" id="oferta">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:48px">
+      <span class="tag">✦ Oferta especial</span>
+      <h2 style="font-family:var(--f-serif);font-size:clamp(34px,4vw,50px);font-weight:300;color:var(--black)">
+        Garanta a sua <em style="font-style:italic;color:var(--brown)">New Ridge</em>
+      </h2>
+    </div>
+    <div class="oferta-box">
+      <div class="oferta-header">✦ &nbsp; 41% de desconto · Estoque limitado &nbsp; ✦</div>
+      <div class="oferta-body">
+        <div class="oferta-name">Bolsa Tote Média New Ridge</div>
+        <div class="oferta-sub">Preta · Couro Legítimo · Ferragens Douradas</div>
+        <div class="oferta-price-from">De R$999,90</div>
+        <div class="oferta-price"><sup>R$</sup>590</div>
+        <div class="oferta-parcel">3x de R$196,67 sem juros</div>
+        <span class="oferta-pix">🟢 R$531,00 via Pix (10% OFF)</span>
+
+        <a href="https://damatelier.com.br/produtos/bolsa-tote-media-new-ridge-preta1/" class="btn">
+          Comprar agora <span class="arrow">→</span>
+        </a>
+
+        <hr class="oferta-divider">
+
+        <ul class="oferta-includes">
+          <li><strong>Bolsa Tote Média New Ridge Preta</strong> em couro legítimo</li>
+          <li><strong>Alça removível de 90 cm</strong> inclusa (ombro ou tiracolo)</li>
+          <li><strong>Forro rosa claro</strong> com bolso organizador + mini espelho</li>
+          <li><strong>Frete grátis</strong> via Jadlog Econômico</li>
+          <li><strong>Devolução grátis</strong> garantida pela Dam Atelier</li>
+        </ul>
+
+        <div class="seguranca">
+          <span>🔒 Compra segura</span>
+          <span>💳 Pix · Cartão · Boleto</span>
+          <span>🔄 Devolução grátis</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <div class="faq-header">
+      <span class="tag">✦ Dúvidas</span>
+      <h2>Perguntas <em>frequentes</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">O couro é realmente legítimo?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Sim. Toda a linha New Ridge é confeccionada em couro legítimo, com toque macio e refinado. É um material que envelhece com beleza — quanto mais usada, mais bonita fica.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Qual o prazo de entrega?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Trabalhamos com Jadlog Econômico (grátis), Correios PAC, SEDEX e Jadlog Rápido. O prazo varia conforme a modalidade e localização. A entrega padrão acontece em até 9 dias úteis. O prazo não contabiliza feriados.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Posso devolver se não gostar?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Sim! A Dam Atelier oferece devolução grátis. Basta entrar em contato pelo WhatsApp ou e-mail dentro do prazo e organizamos a coleta sem custo para você.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Como usar a alça removível?<span class="faq-icon">+</span></button>
+        <div class="faq-a">A alça de 90 cm pode ser usada como tiracolo (transversal) ou no ombro. Ela se encaixa nas argolas douradas laterais e é retirada facilmente quando você preferir usar somente as alças fixas de mão.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">A bolsa cabe tablet ou documentos A4?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Com 33 × 11 × 24 cm, ela comporta tablet de até 10 polegadas, carteira, chaves, cosméticos e documentos no formato A4 dobrados. Muito espaçosa para o dia a dia.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="container">
+    <span class="tag">✦ Não deixe passar</span>
+    <h2>
+      Uma bolsa que vai<br>
+      <em>durar mais</em><br>
+      que as tendências.
+    </h2>
+    <p>Couro legítimo. Design atemporal. 41% OFF por tempo limitado.</p>
+    <a href="https://damatelier.com.br/produtos/bolsa-tote-media-new-ridge-preta1/" class="btn">
+      Garantir minha New Ridge <span class="arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-logo">Dam Atelier</div>
+    <div class="footer-links">
+      <a href="https://damatelier.com.br">A Dam Atelier</a>
+      <a href="https://damatelier.com.br">Contato</a>
+      <a href="https://damatelier.com.br">Trocas e Devoluções</a>
+      <a href="https://damatelier.com.br">Política de Privacidade</a>
+      <a href="https://damatelier.com.br">Termos e Condições</a>
+      <a href="https://wa.me/55SEUNUMERO">WhatsApp</a>
+    </div>
+    <p>© 2026 Dam Atelier · Todos os direitos reservados.</p>
+    <p class="footer-cnpj">CNPJ 65.248.853/0001-92 &nbsp;·&nbsp; damatelier.com.br</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+</script>
+
+</body>
+</html>
